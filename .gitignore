@@ -1,0 +1,163 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# Build artifacts
+trading-platform/target/
+**/target/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.out
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python (for future services)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js (for future React frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+dist/
+build/
+
+# Data files
+data/parquet/
+data/raw/
+data/processed/
+*.parquet
+*.csv
+*.json.gz
+sample-data/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Kubernetes secrets
+k8s/secrets/
+*.key
+*.crt
+*.pem
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Protocol buffer generated files 
+**/*_pb2.py
+**/*_pb2_grpc.py
+# But keep the Rust generated files in 
+
+# Protoc compiler 
+protoc-*.zip
+protoc-*/
+
+# Configuration overrides
+config/local.yml
+config/*.local.yml
+docker-compose.local.yml
+
+# Monitoring and metrics data
+prometheus/
+grafana/data/
+grafana/logs/
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Plan file 
+plan.md
+
+# GitHub directory 
+/.github
+
+# Test coverage reports
+coverage/
+lcov.info
+*.lcov
+
+# Profiling data
+*.prof
+perf.data*
+
+# Documentation build
+docs/_build/
+docs/site/
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Vim
+*.swp
+*.swo
+*.un~
+Session.vim
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Local development overrides
+docker-compose.dev.yml
+.env.development
+.env.production
